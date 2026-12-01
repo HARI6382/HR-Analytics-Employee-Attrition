@@ -95,13 +95,15 @@ The dataset contains employee information such as age, department, job role, mon
 The Excel dashboard summarises key HR metrics and employee attrition patterns through KPI cards and charts.
 
 <!-- Add your dashboard screenshot below -->
-![HR Analytics Dashboard](dashboard1.png.png)
-![HR Analytics Dashboard](dashboard2.png.png)
+![HR Analytics Dashboard](dashboard1.png)
+![HR Analytics Dashboard](dashboard2.png)
+![HR Analytics Dashboard](buisness_insights.png)
 
 ## Project Files
 
-- `HR_Analytics_Employee_Attrition.xlsx` – Excel workbook containing cleaned data, analysis, Pivot Tables, dashboard and business insights.
-- `Dashboard.png` – Dashboard screenshot.
+- `HR_Analytics_Employee_Attrition.xlsx` – Complete Excel workbook with dataset, Pivot Tables, analysis, dashboard and business insights.
+- `Dashboard.png` – Final HR Analytics dashboard.
+- `Business_Insights.png` – Business findings and recommendations.
 
 ## Conclusion
 
